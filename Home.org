@@ -1,0 +1,11 @@
+** General writing hints
+1. Keep it simple
+2. Don’t use complicated sentences
+3. Keep the doc simple from a technical standpoint
+4. Be direct
+5. Tell the user what is going on and how to run a project
+6. Don’t just put in the commands, please explain them
+7. Create a separate page about documentation
+
+
+
